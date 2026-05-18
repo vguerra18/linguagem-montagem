@@ -1,0 +1,43 @@
+# Compiled binaries
+*.o
+*.out
+*.a
+*.so
+*.dll
+*.dylib
+
+# Executables
+vinicius_mariano_t1_b1_c_texto_maquina
+vinicius_mariano_t2_b1_c_engenhariareversa
+
+# Generated output files
+*.saida
+*.invertido
+vinicius_mariano_saida
+
+# Object files and dependencies
+*.d
+*.su
+*.gch
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Backup files
+*.bak
+*.backup
+
+# Old folder structure (before reorganization)
+2025_1_linguagemdemontagem_vinicius_mariano_t1_b1_c_texto_maquina-main/
+2025_1_linguagemdemontagem_vinicius_mariano_t2_b1_c_engenhariareversa-main/
